@@ -70,7 +70,7 @@ cd macos-dfir-toolkit
 
 ### Option 2: Download Directly
 ```bash
-curl -O https://raw.githubusercontent.com/yourusername/macos-dfir-toolkit/main/macos_dfir.py
+curl -O https://raw.githubusercontent.com/Moe-93/macos-dfir-toolkit/main/macos_dfir.py
 chmod +x macos_dfir.py
 ```
 

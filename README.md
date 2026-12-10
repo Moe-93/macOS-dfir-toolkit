@@ -64,7 +64,7 @@ datetime, re, glob, pathlib, collections, typing, dataclasses
 
 ### Option 1: Clone Repository
 ```bash
-git clone https://github.com/yourusername/macos-dfir-toolkit.git
+git clone https://github.com/Moe-93/macOS-dfir-toolkit.git
 cd macos-dfir-toolkit
 ```
 
